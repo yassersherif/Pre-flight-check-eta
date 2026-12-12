@@ -133,18 +133,6 @@
 6. **الوضع Warn:** غيّر الوضع من الإعدادات لـ Warn only، وكرر رقم 5 ← الفاتورة بتتأكد، وفيه رسالة تحذير في الـ chatter.
 7. **فحص جماعي:** علّم على 3 فواتير من القائمة ← Actions ← Pre-flight check (ETA).
 
-### اختبارات أودو الآلية
-
-الموديول فيه اختبارات في `tests/test_preflight.py` (11 اختبار). التشغيل:
-
-```bash
-odoo-bin -d <db> -u eta_preflight --test-enable --test-tags /eta_preflight --stop-after-init
-```
-
-النتيجة على قاعدة فيها `l10n_eg_edi_eta`: **0 failed, 0 errors**.
-وعلى قاعدة أودو 19 عادية من غير `l10n_eg_edi_eta`: **0 failed, 0 errors** (اختباران بيتخطوا لأنهم محتاجين الموديول المصري).
-
----
 
 ## 7) ملاحظات وحدود
 
