@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="res_config_settings_view_form_eta_preflight" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.eta.preflight</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='invoicing_settings']" position="after">
+                <block title="ETA Pre-flight Check" id="eta_preflight_settings">
+                    <setting string="Check customer invoices before they go to the ETA"
+                             help="Runs the Egyptian e-invoicing checks on customer invoices, credit notes and debit notes.">
+                        <div class="content-group">
+                            <div class="mt16">
+                                <label for="eta_preflight_mode" class="col-3 o_light_label"/>
+                                <field name="eta_preflight_mode"/>
+                            </div>
+                            <div class="mt16">
+                                <label for="eta_preflight_scope" class="col-3 o_light_label"/>
+                                <field name="eta_preflight_scope"/>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

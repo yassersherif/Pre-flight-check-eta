@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_eta_preflight_run_user,eta.preflight.run.user,model_eta_preflight_run,account.group_account_invoice,1,1,1,1
+access_eta_preflight_line_user,eta.preflight.line.user,model_eta_preflight_line,account.group_account_invoice,1,1,1,1
